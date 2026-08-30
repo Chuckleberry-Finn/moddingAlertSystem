@@ -11,9 +11,11 @@ description=[h3]Further more, right-clicking the collapse button will hide the s
 description=
 description=If you're interested in utilizing this system to display change-logs all you have to do is create a text file named 'ChangeLog.txt' within your mod's common folder. This mod includes a working example. Note the footer and header must be within spaced square brackets, and the footer must have six hyphens. Also, uploading your mod to the workshop will automatically populate the Steam changelog with the last entry - if the mod is enabled on the main menu.
 description=
+description=[img]https://raw.githubusercontent.com/ChuckTheSheep/chuckImages/main/newRequired.png[/img]
 description=[url=https://ko-fi.com/chuckleberryfinn][img]https://raw.githubusercontent.com/ChuckTheSheep/chuckImages/main/kofi_big.png[/img][/url]
+[url=https://ko-fi.com/chuckleberryfinn][img]https://raw.githubusercontent.com/ChuckTheSheep/chuckImages/main/kofi_big.png[/img][/url]
 description=
-description=[url=https://ko-fi.com/chuckleberryfinn][img]https://raw.githubusercontent.com/ChuckTheSheep/chuckImages/main/newRequired.png[/img][/url]
+description=
 description=
 description=[url=https://chuckleberry-finn.github.io/issues/][img]https://raw.githubusercontent.com/Chuckleberry-Finn/chuckImages/main/bugHunt.png[/img][/url]
 description=
